@@ -1,10 +1,11 @@
-[gd_scene load_steps=10 format=3 uid="uid://dso1w1uqfsxmi"]
+[gd_scene load_steps=11 format=3 uid="uid://dso1w1uqfsxmi"]
 
 [ext_resource type="Script" path="res://addons/run-configs/editor/controls/configs_editor/play_mode_dropdown.gd" id="1_bhvuh"]
 [ext_resource type="Script" path="res://addons/run-configs/editor/controls/configs_editor/configs_editor.gd" id="1_ldnip"]
 [ext_resource type="Script" path="res://addons/run-configs/editor/controls/configs_editor/env_editor.gd" id="3_2bcxm"]
+[ext_resource type="Script" path="res://addons/run-configs/editor/controls/configs_editor/composite_editor.gd" id="3_47qek"]
 
-[sub_resource type="Image" id="Image_hwolb"]
+[sub_resource type="Image" id="Image_4dn1c"]
 data = {
 "data": PackedByteArray(255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 94, 94, 127, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 93, 93, 255, 255, 94, 94, 127, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 94, 94, 127, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 94, 94, 127, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 231, 255, 94, 94, 54, 255, 94, 94, 57, 255, 93, 93, 233, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 231, 255, 94, 94, 54, 255, 94, 94, 57, 255, 93, 93, 233, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 97, 97, 42, 255, 255, 255, 0, 255, 255, 255, 0, 255, 97, 97, 42, 255, 93, 93, 233, 255, 93, 93, 232, 255, 93, 93, 41, 255, 255, 255, 0, 255, 255, 255, 0, 255, 97, 97, 42, 255, 93, 93, 233, 255, 93, 93, 232, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 96, 96, 45, 255, 93, 93, 44, 255, 255, 255, 0, 255, 97, 97, 42, 255, 97, 97, 42, 255, 255, 255, 0, 255, 96, 96, 45, 255, 93, 93, 44, 255, 255, 255, 0, 255, 97, 97, 42, 255, 97, 97, 42, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 96, 96, 45, 255, 93, 93, 235, 255, 94, 94, 234, 255, 95, 95, 43, 255, 255, 255, 0, 255, 255, 255, 0, 255, 96, 96, 45, 255, 93, 93, 235, 255, 94, 94, 234, 255, 95, 95, 43, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 235, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 233, 255, 95, 95, 59, 255, 96, 96, 61, 255, 93, 93, 235, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 233, 255, 95, 95, 59, 255, 96, 96, 61, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 93, 93, 255, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0, 255, 255, 255, 0),
 "format": "RGBA8",
@@ -13,8 +14,8 @@ data = {
 "width": 16
 }
 
-[sub_resource type="ImageTexture" id="ImageTexture_hfgpw"]
-image = SubResource("Image_hwolb")
+[sub_resource type="ImageTexture" id="ImageTexture_jvrdx"]
+image = SubResource("Image_4dn1c")
 
 [sub_resource type="GDScript" id="GDScript_knwq4"]
 script/source = "@tool
@@ -51,7 +52,7 @@ func _ready() -> void:
 [node name="ConfigsEditor" type="ConfirmationDialog"]
 title = "Edit Run Configurations"
 initial_position = 2
-size = Vector2i(698, 400)
+size = Vector2i(897, 400)
 visible = true
 ok_button_text = "Apply"
 script = ExtResource("1_ldnip")
@@ -59,7 +60,7 @@ script = ExtResource("1_ldnip")
 [node name="MarginContainer" type="MarginContainer" parent="."]
 offset_left = 8.0
 offset_top = 8.0
-offset_right = 690.0
+offset_right = 889.0
 offset_bottom = 351.0
 theme_override_constants/margin_left = 8
 theme_override_constants/margin_top = 8
@@ -78,14 +79,14 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Add a new config"
-icon = SubResource("ImageTexture_hfgpw")
+icon = SubResource("ImageTexture_jvrdx")
 script = SubResource("GDScript_knwq4")
 
 [node name="RemoveConfig" type="Button" parent="MarginContainer/ConfigsEditor/HBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Remove selected config"
-icon = SubResource("ImageTexture_hfgpw")
+icon = SubResource("ImageTexture_jvrdx")
 script = SubResource("GDScript_b2o0p")
 
 [node name="HSplitContainer" type="HSplitContainer" parent="MarginContainer/ConfigsEditor"]
@@ -133,7 +134,8 @@ size_flags_horizontal = 3
 layout_mode = 2
 tooltip_text = "Scene that will be run
 This only applies if you run via the custom \"Run Config\" button"
-text = "Run Scene"
+text = "Play Mode
+"
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form"]
 layout_mode = 2
@@ -143,18 +145,22 @@ size_flags_horizontal = 3
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
-item_count = 3
+item_count = 4
 selected = 0
 popup/item_0/text = "Main Scene"
-popup/item_0/icon = SubResource("ImageTexture_hfgpw")
+popup/item_0/icon = SubResource("ImageTexture_jvrdx")
 popup/item_0/id = 0
 popup/item_1/text = "Current Scene"
-popup/item_1/icon = SubResource("ImageTexture_hfgpw")
+popup/item_1/icon = SubResource("ImageTexture_jvrdx")
 popup/item_1/id = 1
 popup/item_2/text = "Custom Scene"
-popup/item_2/icon = SubResource("ImageTexture_hfgpw")
+popup/item_2/icon = SubResource("ImageTexture_jvrdx")
 popup/item_2/id = 2
+popup/item_3/text = "Multiple Instances"
+popup/item_3/icon = SubResource("ImageTexture_jvrdx")
+popup/item_3/id = 3
 script = ExtResource("1_bhvuh")
+tooltips = Array[String](["", "", "", "Allows you to run multiple instances of the game, useful for multiplayer"])
 
 [node name="CustomSceneEdit" type="Button" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form/HBoxContainer"]
 unique_name_in_owner = true
@@ -162,8 +168,47 @@ visible = false
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Choose a scene..."
-icon = SubResource("ImageTexture_hfgpw")
+icon = SubResource("ImageTexture_jvrdx")
 script = SubResource("GDScript_fhb5p")
+
+[node name="CompositeLabel" type="Label" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+tooltip_text = "Environment variables
+Use OS.get_environment() to access these values in runtime"
+text = "Configs To Run"
+
+[node name="CompositeEdit" type="VBoxContainer" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("3_47qek")
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form/CompositeEdit"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 3
+size_flags_stretch_ratio = 6.22
+
+[node name="BtnContainer" type="HBoxContainer" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form/CompositeEdit"]
+layout_mode = 2
+alignment = 2
+
+[node name="AddConfig" type="Button" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form/CompositeEdit/BtnContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 2
+text = "Add"
+icon = SubResource("ImageTexture_jvrdx")
+script = SubResource("GDScript_ggysl")
+
+[node name="DelConfig" type="Button" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form/CompositeEdit/BtnContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 2
+text = "Remove"
+icon = SubResource("ImageTexture_jvrdx")
+script = SubResource("GDScript_ggysl")
 
 [node name="Env" type="Label" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer/Form"]
 layout_mode = 2
@@ -185,7 +230,7 @@ columns = 3
 layout_mode = 2
 size_flags_horizontal = 8
 text = "New Variable"
-icon = SubResource("ImageTexture_hfgpw")
+icon = SubResource("ImageTexture_jvrdx")
 script = SubResource("GDScript_ggysl")
 
 [node name="Hint" type="Label" parent="MarginContainer/ConfigsEditor/HSplitContainer/ScrollContainer/PanelContainer"]

@@ -24,6 +24,8 @@ func _init():
 	for key in env.keys():
 		OS.set_environment(key, env[key])
 
+	print(get_current_config_index())
+
 	print_rich("[color=gray][Run Config][/color] [color=white]Applied environment variables from the [b]%s[/b] config." % config.name)
 
 func _ready():
@@ -31,7 +33,6 @@ func _ready():
 	if not config: return
 	if config.custom_scene != "" and get_tree().current_scene.scene_file_path != config.custom_scene:
 		print_rich("[color=gray][Run Config][/color] [color=yellow][Warn][/color] The [b]%s[/b] config has a custom scene set, but the game is ran from the regular Run button. Please use the config Run button to run the custom scene." % config.name)
-
 
 ## API
 static func get_current_config() -> RunConfig:
@@ -43,6 +44,12 @@ static func get_current_config() -> RunConfig:
 
 	return configs[ind]
 
+static func get_config_from_name(name: StringName) -> RunConfig:
+	var configs := load_configs()
+	for c in configs:
+		if c.name == name:
+			return c
+	return null
 
 static func load_configs() -> Array[RunConfig]:
 	var settings = ProjectSettings.get_setting(_CONFIGS_PATH)
