@@ -1,3 +1,5 @@
+⚠️Warning! Due to an [engine bug](https://github.com/godotengine/godot/issues/126235) in Godot 4.8, using this addon may result in engine crashes when the window is resized. I recommend disabling the addon in the meantime if you run into issues. 
+
 # Godot Run Configurations
 
 [<img src="https://img.shields.io/static/v1?label=GODOT%204.2&message=Asset%20Library&color=478CBF&labelColor=FFFFFF&style=for-the-badge&logo=godotengine">](https://godotengine.org/asset-library/asset/2200)
