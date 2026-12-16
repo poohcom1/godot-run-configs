@@ -1,4 +1,4 @@
-⚠️Warning! Due to an [engine bug](https://github.com/godotengine/godot/issues/126235) in Godot 4.8, using this addon may result in engine crashes when the window is resized. I recommend disabling the addon in the meantime if you run into issues. 
+⚠️Warning! Due to an engine bug in Godot 4.8, using this addon may result in engine crashes when the window is resized. I recommend disabling the addon in the meantime if you run into issues. See https://github.com/poohcom1/godot-run-configs/issues/10 for more details.
 
 # Godot Run Configurations
 
